@@ -7,7 +7,7 @@ on:
 
 jobs:
   generate-doc:
-    uses: Omochice/tataku-shared-actions/.github/workflows/generate-doc.yml@a7eebb878b93905152649c9f457df50d94d32880 # v2.0.64
+    uses: Omochice/tataku-shared-actions/.github/workflows/generate-doc.yml@15d7fe5a3ce475561ac8fc010866e8183765c316 # v2.0.65
     permissions:
       contents: write
       pull-requests: write
